@@ -119,7 +119,7 @@ jobs:
           echo "✅ Coverage threshold met"
 
       - name: 📈 Upload Coverage Reports
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           files: ./backend/target/site/jacoco/jacoco.xml
           flags: backend-production
